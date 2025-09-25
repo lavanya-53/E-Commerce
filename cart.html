@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="index.css"/>
+</head>
+<body class="logo">
+    <section id="header">
+    <a href="#"><img src="img/item.png" width="100" height="50" alt=""/><a>
+        <div>
+
+
+            <ul id="logo">
+                
+                <li><a  href="index.html"> home </a></li>
+                <li><a href="shop.html"> shop </a></li>
+                <li><a  href="blog.html"> blog </a></li>
+                <li><a  href="about.html"> about </a></li>
+                <li><a  href="contact.html"> contact </a></li>
+                <li><a  class='active' href="cart.html"id="lg-bag"> <i class="fa-solid fa-cart-shopping"></i> </a></li>
+                <a href="#"id='lg'><i class="fa-solid fa-xmark"></i></a>
+
+            </ul>
+        </div>
+        <div id="mobile">
+             <a href="cart.html"> <i class="fa-solid fa-cart-shopping"></i> </a>
+            <i id="bar" class="fas fa-outdent"></i>
+        </div>
+    </section>
+    <section id="contact">
+
+        <h1>#cart</h1>
+    
+        <p>Add your coupon code and save upto 70% off!
+        </p>
+    </section>
+<section id="cart">
+    <table  width="100%">
+       <thead>
+        <tr>
+            <th>remove</th>
+            <th>product</th>
+            <th>image</th>
+            <th>price</th>
+            <th>Quantity</th>
+            <th>subtotal</th>
+        </tr>
+       </thead>
+       <tbody>
+        <tr>
+            <td><a href="#" class="btn-danger" ><i class="fa-solid fa-xmark"></i></a></td>
+            <td><img src="img/astro.JPEG" alt=""></td>
+            <td>cartoon astronauts t-shirts</td>
+            <td>$118</td>
+            <td><input type="number" value="1"/></td>
+            <td>$118.19</td>
+        </tr>
+        <tr>
+            <td><a href="#" class="btn-danger" ><i class="fa-solid fa-xmark"></i></a></td>
+            <td><img src="img/s.JPEG" alt=""></td>
+            <td>cartoon astronauts t-shirts</td>
+            <td>$118</td>
+            <td><input type="number" value="1"/></td>
+            <td>$118.19</td>
+        </tr>
+        <tr>
+            <td><a href="#" class="btn-danger" ><i class="fa-solid fa-xmark"></i></a></td>
+            <td><img src="img/boy.JPEG" alt=""></td>
+            <td>cartoon astronauts t-shirts</td>
+            <td>$118</td>
+            <td><input type="number" value="1"/></td>
+            <td>$118.19</td>
+        </tr>
+       </tbody>
+    </table>
+</section>
+<section id="cart-del">
+    <div id="cart-add">
+        <h3>Apply coupon</h3>
+        <div>
+            <input type="text" placeholder="Enter your coupon"/>
+            <button>Apply</button>
+        </div>
+    </div>
+    <div id="coupons">
+        <h3>cart Totals</h3>
+        <table>
+            <tr>
+                <td>cart subtotals</td>
+                <td>$ 335</td>
+            </tr>
+            <tr>
+                <td>shipping</td>
+                <td>free</td>
+            </tr>
+            <tr>
+                <td><strong>total</strong></td>
+                <td><strong>$ 335</strong></td>
+            </tr>
+        </table>
+        <button>proceed to checkout</button>
+    </div>
+</section>
+
+    <section id="newsletter" class="box">
+            <div class="newstext">
+                <h4>Sign up for newsletters</h4>
+                <p>get email updates from our lastest shop and <span>special offers</span></p>
+            </div>
+            <div class="form">
+                <input type="text" placeholder="your email address"/>
+                <button>sign up</button>
+            </div>
+        </section>
+
+        <footer class="box">
+            <div class="col">
+                <img src="img/item.png"width='100px' height="50px" alt=''/>
+                
+                <h4 class="hi">contact</h4>
+                <p><strong>Address:</strong>street 32 San Fransisco</p>
+                <p><strong>Phone:</strong>(+91)01 2349 5553</p>
+                <p><strong>Hours:</strong>10:00-18:00 Mon-Sat</p>
+                <div class="follow">
+                    <h4>Follow Us</h4>
+                    <div class="icons">
+                        <i class="fa-brands fa-facebook"></i>
+                        <i class="fa-brands fa-twitter"></i>
+                        <i class="fa-brands fa-instagram"></i>
+                        <i class="fa-brands fa-youtube"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="col">
+                <h4>About</h4>
+                <a href="#">About Us</a>
+                <a href="#">Delivery Information</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms and conditions</a>
+                <a href="#">contact Us</a> 
+            </div>
+            <div class="col">
+                <h4>My Account</h4>
+                <a href="#">sign in</a>
+                <a href="#">view cart</a>
+                <a href="#">My wishlist</a>
+                <a href="#">Track my order</a>
+                <a href="#">Help</a> 
+            </div>
+            <div class="col install">
+                <h4>Install App</h4>
+                <P>From App store or Google Play</P>
+                <div class="row">
+                    
+                    <img src="img/google.JPEG" alt=""/>
+                </div>
+            
+            <p>secured payment Gateways</p>
+            <img src="img/visa.PNG" width='100px'height='50px'alt=''/>
+            </div>
+        </footer>
+
+        
+
+
+    <script src="script.js"></script> 
+</body>
+</html>
